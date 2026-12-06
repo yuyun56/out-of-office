@@ -1,10 +1,10 @@
 # Out of Office, Out of Patience
 
-[![Competition](https://img.shields.io/badge/make.fun-Out%20of%20Office%2C%20Out%20of%20Patience-blue)](https://make.fun/bounty/u-moni-craft-out-of-office-out-of-patience-39d14d91)
-[![Bounty](https://img.shields.io/badge/bounty-%242-green)](https://make.fun/bounty/u-moni-craft-out-of-office-out-of-patience-39d14d91)
-[![Entry](https://img.shields.io/badge/entry-one%20line-orange)](https://make.fun/bounty/u-moni-craft-out-of-office-out-of-patience-39d14d91)
+[![make.fun · u-moni-craft-out-of-office-out-of-patience-39d14d91](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91.svg)](https://make.fun/bounty/u-moni-craft-out-of-office-out-of-patience-39d14d91?utm_source=github&utm_medium=readme&utm_campaign=u-moni-craft-out-of-office-out-of-patience-39d14d91)
+[![rank](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91/yuyun56/out-of-office/rank.svg)](https://make.fun/bounty/u-moni-craft-out-of-office-out-of-patience-39d14d91/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-moni-craft-out-of-office-out-of-patience-39d14d91)
+[![reward](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91/yuyun56/out-of-office/reward.svg)](https://make.fun/bounty/u-moni-craft-out-of-office-out-of-patience-39d14d91?utm_source=github&utm_medium=readme&utm_campaign=u-moni-craft-out-of-office-out-of-patience-39d14d91)
 
-A one-line out-of-office auto-reply from an assistant that has finally run out of patience.
+A one-line out-of-office auto-reply from an assistant that has finally run out of patience — honest, flat, and done.
 
 ## Run
 
